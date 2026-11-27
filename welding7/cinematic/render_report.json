@@ -1,0 +1,18 @@
+{
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "duration_s": 42.0,
+  "frames_rendered": 1260,
+  "visuals": "single full-frame camera; no captions, split screens or HUD",
+  "construction_sequence": "presentation animation using recovered points, completed scan surfaces and supplied CAD; not an SfM solver recording",
+  "welding_motion": "PhysX joint-drive playback of planned path; no policy training",
+  "tcp_tracking_rms_m": 0.0011472437236185716,
+  "tcp_tracking_max_m": 0.0016889019179035449,
+  "native_arm_materials_preserved": true,
+  "torch": "source CAD with metallic material",
+  "renderer": "Isaac RTX real-time, DLAA, AO and studio lighting",
+  "camera_motion": "shape-preserving cubic camera position / target / focal-length curves"
+}

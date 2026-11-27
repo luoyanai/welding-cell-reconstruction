@@ -1,0 +1,128 @@
+{
+  "source_arm_urdf": "urdf/iimt_ros2_description/urdf/iimt5.urdf",
+  "source_torch_urdf": "urdf/welding/urdf/\u710a\u67aa urdf.SLDASM.urdf",
+  "source_torch_has_texture": false,
+  "source_torch_material": "plain light-gray URDF diffuse colors only; no PBR data",
+  "applied_torch_material": "steel-like metallic preview material, metallic=0.85 roughness=0.25",
+  "arm_materials": "native COLLADA per-component colors, no whole-link recoloring",
+  "flange_to_torch_adapter": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.004
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "torch_adapter_to_body": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "nozzle_center_in_torch_body_m": [
+    -0.09933428570139603,
+    -4.5759346334874663e-14,
+    0.44884852967301353
+  ],
+  "nozzle_axis_in_torch_body": [
+    0.7071067811865475,
+    0.0,
+    0.7071067811865475
+  ],
+  "simulated_wire_extension_m": 0.015,
+  "flange_to_tcp": [
+    [
+      0.7071067811865475,
+      0.0,
+      0.7071067811865476,
+      -0.08872768398359782
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      -4.5759346334874663e-14
+    ],
+    [
+      -0.7071067811865476,
+      0.0,
+      0.7071067811865475,
+      0.46345513139081174
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "tcp_source": "terminal STL nozzle plane center + 15 mm simulated wire, geometry-defined, not physical calibration",
+  "torch_mesh_bounds": {
+    "torch_adapter": {
+      "min_flange_m": [
+        -0.03999999910593033,
+        -0.03999999910593033,
+        7.413327694771876e-10
+      ],
+      "max_flange_m": [
+        0.03999999910593033,
+        0.03999999910593033,
+        0.018000000432133675
+      ]
+    },
+    "torch_body": {
+      "min_flange_m": [
+        -0.23000000417232513,
+        -0.03500000014901161,
+        0.009500000435858965
+      ],
+      "max_flange_m": [
+        0.030000003054738045,
+        0.03500000014901161,
+        0.45971622252464295
+      ]
+    }
+  },
+  "torch_source_mass_kg": 3.64345,
+  "robot_dof": 6,
+  "move_group": "welding_tcp",
+  "base_fixed": true
+}

@@ -1,0 +1,145 @@
+{
+  "source_projects": [
+    "workpiece-reconstruction",
+    "welding7"
+  ],
+  "release_date": "2026-11-27",
+  "source_files": [
+    {
+      "file": "scripts/import_local_assets.py",
+      "sha256": "3c97c2ddbe195314a718a8081e9d58a605b5dd30f19014a07c91c097a3707401",
+      "original_sha256": null
+    },
+    {
+      "file": "welding7/cinematic/sound_design.py",
+      "sha256": "1d9d66d903dc2cf28cf5e45e13063657c2fc9fd525b0a88e6ae2234aef6a20ed",
+      "original_sha256": "1d9d66d903dc2cf28cf5e45e13063657c2fc9fd525b0a88e6ae2234aef6a20ed"
+    },
+    {
+      "file": "welding7/iimt_kinematics.py",
+      "sha256": "ce437cb085723f1343abddfa5aafc9d2af52b3b9510fbd190716740abeaa26e3",
+      "original_sha256": "ce437cb085723f1343abddfa5aafc9d2af52b3b9510fbd190716740abeaa26e3"
+    },
+    {
+      "file": "welding7/plan_welding_demo.py",
+      "sha256": "e310b116c2925ef28e5d7fc6782dea45c2d6e9baa3e091d80adc53799ec721b7",
+      "original_sha256": "e310b116c2925ef28e5d7fc6782dea45c2d6e9baa3e091d80adc53799ec721b7"
+    },
+    {
+      "file": "welding7/prepare_cinematic.py",
+      "sha256": "db794e243b39d7cff00751b6bd41a7199c293d4a99eace51ac2f1c27b873fff6",
+      "original_sha256": "db794e243b39d7cff00751b6bd41a7199c293d4a99eace51ac2f1c27b873fff6"
+    },
+    {
+      "file": "welding7/render_cinematic.py",
+      "sha256": "6b0b859bee99049f5bfe7852cfea7bf1eff4952a9aad0156ab64a34a8fdaa855",
+      "original_sha256": "6b0b859bee99049f5bfe7852cfea7bf1eff4952a9aad0156ab64a34a8fdaa855"
+    },
+    {
+      "file": "welding7/render_cinematic.sh",
+      "sha256": "75b2ad3c085f0d706f5003fa4671511cfc762c0d2f9011c3c9b782a39cd4ebe7",
+      "original_sha256": "d4675510292b64abb3cae313efd111161e736d99f229073ec8bf210c8fc66385"
+    },
+    {
+      "file": "welding7/robot/import_asset.py",
+      "sha256": "2689210c6ad6305db8a315efa96ea0cdff96cf1e16c40b07d2b3bde970ec1ed3",
+      "original_sha256": "2689210c6ad6305db8a315efa96ea0cdff96cf1e16c40b07d2b3bde970ec1ed3"
+    },
+    {
+      "file": "welding7/robot/prepare_assets.py",
+      "sha256": "088cf53e2e559cf73cc03fcbb5738dd6c5ec9859c3f1a4e9189fa8e4bbb5e893",
+      "original_sha256": "2ee7fd5437007ff9964307761caee04897b34dc08f5b58c26738c6382a4f70cf"
+    },
+    {
+      "file": "welding7/robot/restore_materials.py",
+      "sha256": "635be3d2d7eb9d03358613a4024af0d6cec18605e01be0687b74604d2a3cf6a8",
+      "original_sha256": "635be3d2d7eb9d03358613a4024af0d6cec18605e01be0687b74604d2a3cf6a8"
+    },
+    {
+      "file": "welding7/run_welding_demo.py",
+      "sha256": "2b0eae6b1039fd929c450b019f67aff6ffb4634921e8d5142f7e56c2d22e4325",
+      "original_sha256": "2b0eae6b1039fd929c450b019f67aff6ffb4634921e8d5142f7e56c2d22e4325"
+    },
+    {
+      "file": "welding7/view_cinematic.sh",
+      "sha256": "ad8ef3e23f8dde349bc4c78bb1c069a941f1d58070b11537c8ebd6a5876cfa97",
+      "original_sha256": "651272ca3e418df77a3d2e2af31a8161342647338f3d87971c99bd5e18412cc7"
+    },
+    {
+      "file": "welding7/view_welding.sh",
+      "sha256": "6cdb3d351eec7d0290b5318bee2664c43495055c5762da1bd5830963a1c8e67e",
+      "original_sha256": "3f3defe45280bc384cb6ccff296e3374be2a183f9ecf45e94e7b320bae7b31fa"
+    },
+    {
+      "file": "welding7/workcell_visuals.py",
+      "sha256": "346dcdfa2a7de32c9aa7898b400131c00f948fcb62b1b15333b4f6fe1ecea492",
+      "original_sha256": "346dcdfa2a7de32c9aa7898b400131c00f948fcb62b1b15333b4f6fe1ecea492"
+    },
+    {
+      "file": "workpiece-reconstruction/apply_metric.py",
+      "sha256": "dba3e6df51cb6645e944cb8c62d68abb417a2931f24122552c88fba8d5dcd9bb",
+      "original_sha256": "dba3e6df51cb6645e944cb8c62d68abb417a2931f24122552c88fba8d5dcd9bb"
+    },
+    {
+      "file": "workpiece-reconstruction/calibrate_scene.py",
+      "sha256": "de961a369e863c546661ec1a35ffdfc471e3af81daf2fb6e2083d81287db1621",
+      "original_sha256": "8266fdfa7e85732f9c1874fd4027220e1dbfb029ef9e41c78de21a76a5ca4a1e"
+    },
+    {
+      "file": "workpiece-reconstruction/export_textured_usd.py",
+      "sha256": "124e9f69307d9401bf1151d74b112f81b5b6219f55b5e694b4450c60c4d3c96b",
+      "original_sha256": "124e9f69307d9401bf1151d74b112f81b5b6219f55b5e694b4450c60c4d3c96b"
+    },
+    {
+      "file": "workpiece-reconstruction/extract_seam.py",
+      "sha256": "2d8ecec7299711da902c78890cd409059c55ff4fa49fae7e8e2e14c6f6c3b28e",
+      "original_sha256": "2d8ecec7299711da902c78890cd409059c55ff4fa49fae7e8e2e14c6f6c3b28e"
+    },
+    {
+      "file": "workpiece-reconstruction/finish_geometry_sfm.py",
+      "sha256": "6ae63646c5865ffa8f3eb1633e7781e9cc8d32be0b8619cdf1347a386b1f5057",
+      "original_sha256": "6ae63646c5865ffa8f3eb1633e7781e9cc8d32be0b8619cdf1347a386b1f5057"
+    },
+    {
+      "file": "workpiece-reconstruction/reconstruct_dense.py",
+      "sha256": "46cb9d6aa718229080fd55dcbedfc5edce5151caca23569ea811902661c35f80",
+      "original_sha256": "46cb9d6aa718229080fd55dcbedfc5edce5151caca23569ea811902661c35f80"
+    },
+    {
+      "file": "workpiece-reconstruction/reconstruct_sfm.py",
+      "sha256": "b0f47006b469fa8edbc2ab59b08225f638460e6cb302bf89f5f463e9a243eea9",
+      "original_sha256": "b0f47006b469fa8edbc2ab59b08225f638460e6cb302bf89f5f463e9a243eea9"
+    },
+    {
+      "file": "workpiece-reconstruction/regularize_workpiece.py",
+      "sha256": "280c5eda28b6166fab6a7e9242b5116fd01ebf6886e1b27983de462438ea8ea4",
+      "original_sha256": "280c5eda28b6166fab6a7e9242b5116fd01ebf6886e1b27983de462438ea8ea4"
+    },
+    {
+      "file": "workpiece-reconstruction/run.sh",
+      "sha256": "e1297da9508367690d894ba6e2ba24bf0c4131857173141e525118ede0ecb71a",
+      "original_sha256": "e1297da9508367690d894ba6e2ba24bf0c4131857173141e525118ede0ecb71a"
+    },
+    {
+      "file": "workpiece-reconstruction/texture_scene.py",
+      "sha256": "6560f9ddcaa43b4beecd04018185aa186c60a26013d941fe096f6d7ff63c3ce6",
+      "original_sha256": "6560f9ddcaa43b4beecd04018185aa186c60a26013d941fe096f6d7ff63c3ce6"
+    }
+  ],
+  "modifications": [
+    "Local asset import with checksum verification and dry-run",
+    "Recreate torch mesh intermediates from owned STL assets",
+    "URDF_ASSET_ROOT and ISAAC_PYTHON configuration",
+    "Cinematic wrapper prepares construction geometry",
+    "Calibration follows the selected sparse model",
+    "English workflow documentation and dependency/attribution files"
+  ],
+  "excluded": [
+    "Original CAD and derived robot assets",
+    "Raw source photographs",
+    "Photo-derived textured geometry",
+    "Videos, soundtracks, rendered frames",
+    "Gaussian splatting outputs",
+    "Environment installations"
+  ]
+}

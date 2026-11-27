@@ -1,0 +1,6 @@
+# Install into a compatible Isaac Sim 4.0 Python environment.
+# Isaac Sim supplies isaacsim, omni.isaac.*, pxr and the RTX / PhysX runtime.
+-r requirements-planning.txt
+open3d==0.18.0
+imageio==2.38.0
+imageio-ffmpeg==0.6.0

@@ -1,0 +1,95 @@
+{
+  "description": "Original user-supplied robot and torch inputs; these files are NOT distributed in this repository. Hashes identify the local research inputs, not a redistribution license.",
+  "files": [
+    {
+      "path": "urdf/iimt_ros2_description/meshes/iimt5/collision/base_link.stl",
+      "bytes": 357684,
+      "sha256": "b1c508954512c2daa211e0ab7419bf148f88aedab109132283ed336cea153b38"
+    },
+    {
+      "path": "urdf/iimt_ros2_description/meshes/iimt5/collision/fore_arm_link.stl",
+      "bytes": 1594584,
+      "sha256": "154ce2490d12309c50147aedabd199ee3d521c2184cc2fefe40464813ec5af46"
+    },
+    {
+      "path": "urdf/iimt_ros2_description/meshes/iimt5/collision/shoulder_link.stl",
+      "bytes": 935784,
+      "sha256": "eabc67f8b27821a8f7226bd8657729739d21c1d94d0dd53632f5d2d26dd2c548"
+    },
+    {
+      "path": "urdf/iimt_ros2_description/meshes/iimt5/collision/upper_arm_link.stl",
+      "bytes": 2900084,
+      "sha256": "8d3db74d854fd67dcae80d00c3606fb380cd667277939e606f60d4abffceb77d"
+    },
+    {
+      "path": "urdf/iimt_ros2_description/meshes/iimt5/collision/wrist_1_link.stl",
+      "bytes": 846234,
+      "sha256": "6d5ba9cf015213a3586eae9a5ce79c297285177179d799e10ea417f0aaa08219"
+    },
+    {
+      "path": "urdf/iimt_ros2_description/meshes/iimt5/collision/wrist_2_link.stl",
+      "bytes": 826784,
+      "sha256": "8049b114a20aba2c2332de135d92beac509f2a5350565ed5f208eac7cc72f0a2"
+    },
+    {
+      "path": "urdf/iimt_ros2_description/meshes/iimt5/collision/wrist_3_link.stl",
+      "bytes": 516984,
+      "sha256": "4ede39cd62678bbd292714017b1b882afcbe4c46ceceab59df834c5d022ddd86"
+    },
+    {
+      "path": "urdf/iimt_ros2_description/meshes/iimt5/visual/base_link.dae",
+      "bytes": 1511168,
+      "sha256": "944065d6c6f296c02f42fabaa4dcce3562f1285b9f684d4491fb8ce122fb1ee1"
+    },
+    {
+      "path": "urdf/iimt_ros2_description/meshes/iimt5/visual/fore_arm_link.dae",
+      "bytes": 6788119,
+      "sha256": "0f26190d323107c87b3949eb0d2c24567cf58993cac087f654df13fc363cab16"
+    },
+    {
+      "path": "urdf/iimt_ros2_description/meshes/iimt5/visual/shoulder_link.dae",
+      "bytes": 3900654,
+      "sha256": "c6fb35054592d2632dfc83bceb844f92f6f30de5b4edf69d11c086a78d9db85d"
+    },
+    {
+      "path": "urdf/iimt_ros2_description/meshes/iimt5/visual/upper_arm_link.dae",
+      "bytes": 12321204,
+      "sha256": "7c7c20e80619598e2525b674464dbecae7d68535db5b9e5bcd50c4ae3a087bfd"
+    },
+    {
+      "path": "urdf/iimt_ros2_description/meshes/iimt5/visual/wrist_1_link.dae",
+      "bytes": 3578910,
+      "sha256": "f37767ef67a1e745cef45bb58440d500b4cd118d13445aac05a98a8dacbbcdd4"
+    },
+    {
+      "path": "urdf/iimt_ros2_description/meshes/iimt5/visual/wrist_2_link.dae",
+      "bytes": 3472281,
+      "sha256": "363e1029dd53e84545dca766be5a76918345e17f613323c9c373538d44c8a158"
+    },
+    {
+      "path": "urdf/iimt_ros2_description/meshes/iimt5/visual/wrist_3_link.dae",
+      "bytes": 2206310,
+      "sha256": "d1104f69a15695a38a8ab0ef76ef0bc5f46bbbeea7ce702a2a7d5f4730459d26"
+    },
+    {
+      "path": "urdf/iimt_ros2_description/urdf/iimt5.urdf",
+      "bytes": 9294,
+      "sha256": "e4dfbde86f4dacbc8b3096ef28bc6a6dee2e56650bd8e78cf938ea1701f29e9a"
+    },
+    {
+      "path": "urdf/welding/meshes/1_Link.STL",
+      "bytes": 3034984,
+      "sha256": "e7cc92e8f4ebd309e3db4edcc075f1ce79e3a6b55298bae5ad7684fe5d01d319"
+    },
+    {
+      "path": "urdf/welding/meshes/base_link.STL",
+      "bytes": 80484,
+      "sha256": "d44d87f7dc6df9419942b9ac254a71d7f709ea329920b187d656984830171a69"
+    },
+    {
+      "path": "urdf/welding/urdf/\u710a\u67aa urdf.SLDASM.urdf",
+      "bytes": 2441,
+      "sha256": "0f382356cf516f1a7f218419beb54df2ef3b9013e4870848b59bd9200211cc0f"
+    }
+  ]
+}

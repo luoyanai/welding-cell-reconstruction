@@ -1,0 +1,8 @@
+{
+  "prepared_robot_dof": 6,
+  "native_material_components": 23,
+  "trajectory_knots": 287,
+  "max_fk_error_m": 3.8687126097357815e-13,
+  "tcp_matches_recorded": true,
+  "scope": "Preparation and forward kinematics using owned external CAD in an isolated temporary directory; no simulator execution"
+}

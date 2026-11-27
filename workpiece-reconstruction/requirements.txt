@@ -1,0 +1,10 @@
+# Versions used for the welding7 workpiece on this machine.
+# Dense stereo needs a CUDA build of pycolmap; a CPU-only build stops in reconstruct_dense.py.
+pycolmap==4.2.1
+open3d==0.18.0
+opencv-python==4.11.0.86
+numpy==1.26.4
+scipy==1.14.1
+Pillow==11.3.0
+# export_textured_usd.py also needs OpenUSD (pxr). It is not a pip package here;
+# on this machine it comes from the system Python's ~/.local USD install.

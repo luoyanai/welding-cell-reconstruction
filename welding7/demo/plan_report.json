@@ -1,0 +1,47 @@
+{
+  "seam": "main wall exterior base fillet",
+  "mode": "simulation demonstration; not real robot program",
+  "base_position_m": [
+    -0.5,
+    0.0,
+    0.018
+  ],
+  "base_registration": "chosen virtual placement; not measured extrinsics",
+  "meters_per_sfm_unit": 0.07955371883162213,
+  "nominal_welding_speed_m_s": 0.015,
+  "standoff_m": 0.006,
+  "torch_tilt_from_vertical_degrees": 30,
+  "tcp_model": "supplied STL torch; geometry-defined wire-tip TCP",
+  "welding_length_m": 0.1640245559847021,
+  "cycle_duration_s": 20.93497039898014,
+  "sample_count": 287,
+  "collision_samples_checked": 573,
+  "collision_geometry": "URDF robot + supplied torch + completed scan triangle mesh + table box",
+  "max_ik_position_error_m": 3.8687462922203515e-13,
+  "max_ik_rotation_error_rad": 1.5674258915882685e-12,
+  "max_joint_speed_rad_s": [
+    0.037617252641464406,
+    0.17869369263893303,
+    0.20230523964639083,
+    0.20680860259204864,
+    0.02603197338130615,
+    0.031621544463601485
+  ],
+  "boxes": [
+    {
+      "name": "table",
+      "center": [
+        0,
+        0,
+        -0.04
+      ],
+      "size": [
+        1.6,
+        1.4,
+        0.08
+      ],
+      "yaw": 0
+    }
+  ],
+  "tracking_training": false
+}
